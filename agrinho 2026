@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futuro Sustentável</title>
+    <style>
+        /* Estilos base (CSS) inspirados na floresta */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: #e8f5e9; /* Fundo verde bem clarinho */
+            color: #1b5e20; /* Texto verde escuro */
+        }
+
+        /* Cabeçalho do site */
+        header {
+            background: linear-gradient(rgba(27, 94, 32, 0.8), rgba(27, 94, 32, 0.9)), url('https://images.unsplash.com/photo-1448375240586-882707db888b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: #ffffff;
+            text-align: center;
+            padding: 100px 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        header p {
+            font-size: 1.2em;
+            margin-top: 10px;
+        }
+
+        /* Área principal de conteúdo */
+        main {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #ffffff;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(46, 139, 87, 0.1);
+            border-top: 5px solid #2e8b57; /* Linha verde floresta no topo */
+        }
+
+        h2 {
+            color: #2e8b57;
+            font-size: 2em;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        p {
+            line-height: 1.8;
+            font-size: 1.1em;
+            color: #333333;
+            text-align: justify;
+        }
+
+        .highlight {
+            background-color: #c8e6c9;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            font-weight: 600;
+            text-align: center;
+            color: #1b5e20;
+        }
+
+        /* Rodapé */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #1b5e20;
+            color: white;
+            margin-top: 40px;
+        }
+
+        /* Efeito visual de folhas */
+        .leaf-icon {
+            font-size: 40px;
+            text-align: center;
+            display: block;
+            margin-bottom: -10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Futuro Sustentável 🌿</h1>
+        <p>A tecnologia avança, mas a nossa raiz é a natureza.</p>
+    </header>
+
+    <main>
+        <span class="leaf-icon">🌳</span>
+        <h2>Por que respeitar o meio ambiente na era da tecnologia?</h2>
+        
+        <p>Vivemos em uma época incrível. Temos inteligência artificial, carros elétricos, viagens espaciais e cidades cada vez mais conectadas. Com tanta tecnologia nova surgindo todos os dias, pode parecer que não dependemos mais tanto da natureza. Mas isso é um grande mito.</p>
+
+        <p>A verdade é que <strong>a tecnologia não substitui os serviços básicos da Terra</strong>. Nenhuma máquina no mundo consegue fabricar oxigênio com a mesma eficiência e perfeição que a floresta amazônica ou os oceanos. Nenhum robô consegue polinizar flores e garantir a produção dos nossos alimentos tão bem quanto as abelhas.</p>
+
+        <div class="highlight">
+            "A tecnologia deve ser uma ferramenta para curar e proteger o planeta, não uma desculpa para destruí-lo."
+        </div>
+
+        <p>Além disso, todas as nossas tecnologias são feitas de materiais que vêm da Terra. Nossos smartphones, baterias e computadores precisam de minerais extraídos do solo. Se não cuidarmos do meio ambiente e não formos sustentáveis, os recursos vão acabar.</p>
+
+        <p>O futuro ideal não é aquele onde a natureza foi substituída por máquinas de metal frio. O verdadeiro futuro sustentável é <strong>verde e tecnológico</strong>. É usar drones para plantar árvores, satélites para monitorar o desmatamento e energia solar para alimentar nossas cidades. Respeitar o meio ambiente hoje é a única garantia de que teremos um planeta onde nossa tecnologia possa existir amanhã.</p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Construindo um Futuro Verde e Tecnológico.</p>
+    </footer>
+
+</body>
+</html>
